@@ -1,0 +1,164 @@
+﻿Frontend Developer
+Backend Developer
+Full Stack Developer
+Software Engineer
+Python Developer
+Java Developer
+C++ Developer
+PHP Developer
+MERN Stack Developer
+MEAN Stack Developer
+Web Developer
+API Developer
+Mobile App Developer
+Android Developer
+iOS Developer
+Game Developer
+Embedded Systems Engineer
+Artificial Intelligence & Data Science
+Data Scientist
+Machine Learning Engineer
+AI Engineer
+Deep Learning Engineer
+NLP Engineer
+Computer Vision Engineer
+Prompt Engineer
+AI Researcher
+Data Analyst
+Business Analyst
+Big Data Engineer
+Data Engineer
+BI Developer
+ML Ops Engineer
+Cloud & DevOps
+Cloud Engineer
+AWS Engineer
+Azure Engineer
+Google Cloud Engineer
+DevOps Engineer
+Site Reliability Engineer
+Platform Engineer
+Infrastructure Engineer
+Kubernetes Engineer
+Docker Engineer
+Cybersecurity
+Cybersecurity Analyst
+Ethical Hacker
+Penetration Tester
+Security Engineer
+SOC Analyst
+Network Security Engineer
+Digital Forensics Expert
+Malware Analyst
+Information Security Analyst
+Networking
+Network Engineer
+System Administrator
+Network Administrator
+Telecom Engineer
+Infrastructure Support Engineer
+Database & ERP
+Database Administrator
+SQL Developer
+Oracle DBA
+MongoDB Engineer
+ERP Consultant
+SAP Consultant
+UI/UX & Design
+UI Designer
+UX Designer
+Product Designer
+Graphic Designer
+Motion Graphic Designer
+Visual Designer
+Brand Designer
+Illustrator
+Digital Marketing
+SEO Specialist
+Digital Marketing Specialist
+Social Media Manager
+Content Strategist
+Performance Marketer
+Email Marketing Specialist
+Influencer Marketing Manager
+Growth Hacker
+Marketing Analyst
+Content Creation & Media
+Content Writer
+Copywriter
+Video Editor
+YouTuber
+Podcaster
+Script Writer
+Thumbnail Designer
+Animator
+Creative Director
+Business & Management
+Project Manager
+Product Manager
+Operations Manager
+Business Development Executive
+Sales Manager
+HR Manager
+Recruiter
+Consultant
+Entrepreneur
+Startup Founder
+Finance & Accounting
+Financial Analyst
+Investment Banker
+Accountant
+Auditor
+Tax Consultant
+Risk Analyst
+Stock Market Analyst
+Finance Manager
+Healthcare & Medical
+Doctor
+Nurse
+Pharmacist
+Medical Assistant
+Healthcare Administrator
+Lab Technician
+Physiotherapist
+Nutritionist
+Education & Research
+Teacher
+Professor
+Research Scientist
+Academic Researcher
+Online Tutor
+Instructional Designer
+Legal & Government
+Lawyer
+Legal Advisor
+Judge
+Civil Servant
+Public Policy Analyst
+Government Officer
+Mechanical & Core Engineering
+Mechanical Engineer
+Civil Engineer
+Electrical Engineer
+Electronics Engineer
+Automobile Engineer
+Robotics Engineer
+Manufacturing Engineer
+E-commerce & Retail
+E-commerce Manager
+Store Manager
+Supply Chain Analyst
+Logistics Manager
+Retail Sales Executive
+spitality & Tourism
+Hotel Manager
+Travel Consultant
+Chef
+Event Manager
+Tourism Coordinator
+eelancing & Remote Careers
+Freelance Developer
+Freelance Designer
+Freelance Video Editor
+Virtual Assistant
+Remote Customer Support Specialist

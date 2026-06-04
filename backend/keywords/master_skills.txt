@@ -1,0 +1,183 @@
+﻿Python
+Java
+C
+C++
+C#
+JavaScript
+TypeScript
+Go
+Rust
+Kotlin
+Swift
+PHP
+Ruby
+Perl
+Scala
+R
+MATLAB
+Dart
+Shell Scripting
+Bash
+Web Development
+HTML
+CSS
+SASS
+Bootstrap
+Tailwind CSS
+React
+Next.js
+Angular
+Vue.js
+Node.js
+Express.js
+Django
+Flask
+FastAPI
+REST API
+GraphQL
+JWT Authentication
+WebSockets
+Mobile App Development
+Android Development
+iOS Development
+Flutter
+React Native
+SwiftUI
+Kotlin Multiplatform
+AI / Machine Learning
+Machine Learning
+Deep Learning
+Artificial Intelligence
+Natural Language Processing
+Computer Vision
+Neural Networks
+TensorFlow
+PyTorch
+Keras
+Scikit-learn
+OpenCV
+Transformers
+LLMs
+LangChain
+CrewAI
+Hugging Face
+Prompt Engineering
+RAG
+Fine-tuning
+Model Evaluation
+Data Science & Analytics
+Data Analysis
+Data Visualization
+Pandas
+NumPy
+Matplotlib
+Seaborn
+Power BI
+Tableau
+Excel
+Statistical Analysis
+Business Intelligence
+ETL
+Database Technologies
+SQL
+MySQL
+PostgreSQL
+MongoDB
+Redis
+SQLite
+Oracle
+Firebase
+Supabase
+Cassandra
+Cloud & DevOps
+AWS
+Azure
+Google Cloud
+Docker
+Kubernetes
+CI/CD
+GitHub Actions
+Jenkins
+Terraform
+Linux
+Nginx
+Apache
+Vercel
+Netlify
+Cybersecurity
+Network Security
+Ethical Hacking
+Penetration Testing
+OWASP
+SIEM
+Malware Analysis
+Cryptography
+Digital Forensics
+Vulnerability Assessment
+Software Engineering
+Data Structures
+Algorithms
+Object-Oriented Programming
+System Design
+Design Patterns
+Microservices
+Agile
+Scrum
+Testing
+Unit Testing
+Integration Testing
+Debugging
+UI/UX & Design
+Figma
+Adobe XD
+Photoshop
+Illustrator
+Canva
+Wireframing
+Prototyping
+User Research
+Digital Marketing
+SEO
+SEM
+Google Ads
+Facebook Ads
+Content Marketing
+Email Marketing
+Social Media Marketing
+Affiliate Marketing
+Influencer Marketing
+Copywriting
+Video Editing & Content Creation
+DaVinci Resolve
+Premiere Pro
+After Effects
+CapCut
+Final Cut Pro
+Motion Graphics
+Color Grading
+YouTube SEO
+Thumbnail Design
+Business & Finance
+Financial Analysis
+Accounting
+Business Analytics
+Market Research
+Project Management
+Risk Management
+Sales
+CRM
+SAP
+ERP
+Soft Skills
+Communication
+Leadership
+Problem Solving
+Critical Thinking
+Teamwork
+Time Management
+Creativity
+Adaptability
+Public Speaking
+Negotiation
+Decision Making
+

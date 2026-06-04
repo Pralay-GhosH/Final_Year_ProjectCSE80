@@ -1,0 +1,347 @@
+{
+  "Frontend Developer": [
+    "html",
+    "css",
+    "sass",
+    "bootstrap",
+    "tailwind css",
+    "javascript",
+    "typescript",
+    "react",
+    "next.js",
+    "angular",
+    "vue.js",
+    "figma"
+  ],
+
+  "Backend Developer": [
+    "node.js",
+    "express.js",
+    "django",
+    "flask",
+    "fastapi",
+    "graphql",
+    "jwt authentication",
+    "rest api",
+    "mysql",
+    "postgresql",
+    "mongodb",
+    "redis"
+  ],
+
+  "Full Stack Developer": [
+    "html",
+    "css",
+    "javascript",
+    "react",
+    "node.js",
+    "express.js",
+    "mongodb",
+    "mysql",
+    "rest api",
+    "git"
+  ],
+
+  "Software Engineer": [
+    "data structures",
+    "algorithms",
+    "object-oriented programming",
+    "system design",
+    "design patterns",
+    "debugging",
+    "testing",
+    "agile",
+    "scrum"
+  ],
+
+  "Python Developer": [
+    "python",
+    "django",
+    "flask",
+    "fastapi",
+    "sql",
+    "postgresql",
+    "api"
+  ],
+
+  "Java Developer": [
+    "java",
+    "spring",
+    "hibernate",
+    "mysql",
+    "oop",
+    "algorithms"
+  ],
+
+  "Data Scientist": [
+    "python",
+    "machine learning",
+    "deep learning",
+    "tensorflow",
+    "pytorch",
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "data analysis",
+    "data visualization",
+    "sql",
+    "power bi",
+    "tableau"
+  ],
+
+  "Machine Learning Engineer": [
+    "machine learning",
+    "deep learning",
+    "tensorflow",
+    "pytorch",
+    "keras",
+    "scikit-learn",
+    "opencv",
+    "model evaluation",
+    "python"
+  ],
+
+  "AI Engineer": [
+    "artificial intelligence",
+    "machine learning",
+    "deep learning",
+    "transformers",
+    "llms",
+    "langchain",
+    "hugging face",
+    "prompt engineering",
+    "rag",
+    "fine-tuning"
+  ],
+
+  "NLP Engineer": [
+    "natural language processing",
+    "transformers",
+    "hugging face",
+    "llms",
+    "langchain",
+    "python"
+  ],
+
+  "Computer Vision Engineer": [
+    "computer vision",
+    "opencv",
+    "tensorflow",
+    "pytorch",
+    "deep learning"
+  ],
+
+  "Data Analyst": [
+    "excel",
+    "sql",
+    "python",
+    "power bi",
+    "tableau",
+    "data visualization",
+    "business intelligence",
+    "pandas"
+  ],
+
+  "Business Analyst": [
+    "business analytics",
+    "excel",
+    "market research",
+    "power bi",
+    "tableau",
+    "communication"
+  ],
+
+  "Cloud Engineer": [
+    "aws",
+    "azure",
+    "google cloud",
+    "linux",
+    "docker",
+    "kubernetes",
+    "terraform"
+  ],
+
+  "DevOps Engineer": [
+    "docker",
+    "kubernetes",
+    "jenkins",
+    "github actions",
+    "ci/cd",
+    "terraform",
+    "linux",
+    "nginx"
+  ],
+
+  "Cybersecurity Analyst": [
+    "network security",
+    "ethical hacking",
+    "penetration testing",
+    "owasp",
+    "siem",
+    "cryptography",
+    "digital forensics",
+    "vulnerability assessment"
+  ],
+
+  "Network Engineer": [
+    "network security",
+    "linux",
+    "apache",
+    "nginx",
+    "infrastructure",
+    "system administration"
+  ],
+
+  "Database Administrator": [
+    "mysql",
+    "postgresql",
+    "oracle",
+    "mongodb",
+    "redis",
+    "sql",
+    "database management"
+  ],
+
+  "UI Designer": [
+    "figma",
+    "adobe xd",
+    "wireframing",
+    "prototyping",
+    "user research",
+    "canva"
+  ],
+
+  "UX Designer": [
+    "figma",
+    "user research",
+    "wireframing",
+    "prototyping",
+    "design thinking"
+  ],
+
+  "Graphic Designer": [
+    "photoshop",
+    "illustrator",
+    "canva",
+    "branding",
+    "visual design"
+  ],
+
+  "Video Editor": [
+    "davinci resolve",
+    "premiere pro",
+    "after effects",
+    "capcut",
+    "motion graphics",
+    "color grading"
+  ],
+
+  "Digital Marketing Specialist": [
+    "seo",
+    "sem",
+    "google ads",
+    "facebook ads",
+    "content marketing",
+    "email marketing",
+    "social media marketing"
+  ],
+
+  "SEO Specialist": [
+    "seo",
+    "google ads",
+    "content marketing",
+    "analytics"
+  ],
+
+  "Content Writer": [
+    "copywriting",
+    "content marketing",
+    "communication",
+    "creativity"
+  ],
+
+  "Project Manager": [
+    "project management",
+    "leadership",
+    "communication",
+    "agile",
+    "scrum",
+    "decision making"
+  ],
+
+  "Product Manager": [
+    "product management",
+    "business analytics",
+    "leadership",
+    "market research",
+    "communication"
+  ],
+
+  "Financial Analyst": [
+    "financial analysis",
+    "excel",
+    "accounting",
+    "risk management",
+    "business analytics"
+  ],
+
+  "Teacher": [
+    "communication",
+    "leadership",
+    "public speaking",
+    "instructional design"
+  ],
+
+  "Research Scientist": [
+    "research",
+    "data analysis",
+    "machine learning",
+    "python",
+    "critical thinking"
+  ],
+
+  "Mechanical Engineer": [
+    "matlab",
+    "cad",
+    "manufacturing",
+    "problem solving"
+  ],
+
+  "Civil Engineer": [
+    "autocad",
+    "construction",
+    "project management"
+  ],
+
+  "Electrical Engineer": [
+    "c",
+    "embedded systems",
+    "circuit design",
+    "matlab"
+  ],
+
+  "Robotics Engineer": [
+    "python",
+    "c++",
+    "robotics",
+    "opencv",
+    "machine learning"
+  ],
+
+  "Freelance Developer": [
+    "web development",
+    "frontend",
+    "backend",
+    "react",
+    "node.js",
+    "communication"
+  ],
+
+  "Freelance Designer": [
+    "figma",
+    "photoshop",
+    "illustrator",
+    "canva",
+    "branding"
+  ]
+}

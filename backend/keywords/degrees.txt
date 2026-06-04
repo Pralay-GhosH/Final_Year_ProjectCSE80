@@ -1,0 +1,121 @@
+b.tech
+m.tech
+b.e
+m.e
+bca
+mca
+bsc
+msc
+b.com
+m.com
+ba
+ma
+bba
+mba
+phd
+doctorate
+diploma
+polytechnic
+associate degree
+bachelor
+master
+bachelor of technology
+master of technology
+bachelor of engineering
+master of engineering
+bachelor of computer applications
+master of computer applications
+bachelor of science
+master of science
+bachelor of commerce
+master of commerce
+bachelor of arts
+master of arts
+bachelor of business administration
+master of business administration
+computer science
+information technology
+electronics and communication
+electrical engineering
+mechanical engineering
+civil engineering
+chemical engineering
+biotechnology
+aerospace engineering
+automobile engineering
+data science
+artificial intelligence
+machine learning
+cybersecurity
+cloud computing
+software engineering
+information systems
+business analytics
+statistics
+mathematics
+physics
+chemistry
+economics
+finance
+marketing
+human resources
+law
+llb
+llm
+chartered accountant
+ca
+company secretary
+cs
+cost accountant
+cma
+mbbs
+bds
+bams
+bhms
+md
+ms
+nursing
+pharmacy
+b.pharm
+m.pharm
+architecture
+b.arch
+m.arch
+fashion designing
+hotel management
+journalism
+mass communication
+animation
+multimedia
+graphic design
+ui ux design
+fine arts
+education
+b.ed
+m.ed
+psychology
+sociology
+political science
+history
+geography
+english honours
+computer applications
+commerce
+science
+arts
+vocational training
+certification
+post graduate diploma
+pgdm
+iit
+nit
+iiit
+engineering
+medical
+management
+distance education
+open university
+undergraduate
+postgraduate
+ug
+pg

@@ -1,0 +1,438 @@
+/* =========================================
+   PROFESSIONAL SaaS NAVBAR
+========================================= */
+
+.navbar {
+
+  position: sticky;
+  top: 0;
+
+  z-index: 1000;
+
+  width: 100%;
+
+  padding: 24px 0 18px;
+
+  background: linear-gradient(
+    135deg,
+    #f8fafc 0%,
+    #eef2ff 50%,
+    #ffffff 100%
+  );
+
+  backdrop-filter: blur(10px);
+
+  transition:
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+
+}
+
+/* =========================================
+   SCROLLED EFFECT
+========================================= */
+
+.navbar.scrolled {
+
+  box-shadow:
+    0 10px 35px rgba(
+      15,
+      23,
+      42,
+      0.08
+    );
+
+}
+
+/* =========================================
+   MAIN LAYOUT
+========================================= */
+
+.navbar-layout {
+
+  display: grid;
+
+  grid-template-columns:
+    1fr auto 1fr;
+
+  align-items: center;
+
+  max-width: 1240px;
+
+  margin: 0 auto;
+
+  padding: 0 20px;
+
+}
+
+/* =========================================
+   LOGO
+========================================= */
+
+.nav-brand {
+
+  justify-self: start;
+
+}
+
+.nav-brand h2 {
+
+  font-size: 34px;
+
+  font-weight: 800;
+
+  letter-spacing: -1px;
+
+  color: #6d5dfc;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+
+}
+
+.nav-brand h2:hover {
+
+  opacity: 0.9;
+
+}
+
+/* =========================================
+   CENTER NAVIGATION
+========================================= */
+
+.nav-center {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 42px;
+
+}
+
+.nav-center a {
+
+  text-decoration: none;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  color: #334155;
+
+  position: relative;
+
+  transition:
+    color 0.25s ease,
+    opacity 0.25s ease;
+
+}
+
+.nav-center a:hover {
+
+  color: #6d5dfc;
+
+  opacity: 0.95;
+
+}
+
+/* =========================================
+   DROPDOWN
+========================================= */
+
+.dropdown {
+
+  position: relative;
+
+}
+
+/* DROPDOWN BUTTON */
+
+.dropbtn {
+
+  background: none;
+
+  border: none;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  color: #334155;
+
+  cursor: pointer;
+
+  transition:
+    color 0.25s ease,
+    opacity 0.25s ease;
+
+}
+
+.dropbtn:hover {
+
+  color: #6d5dfc;
+
+  opacity: 0.95;
+
+}
+
+/* =========================================
+   DROPDOWN MENU
+========================================= */
+
+.dropdown-content {
+
+  position: absolute;
+
+  top: 42px;
+  left: 0;
+
+  min-width: 250px;
+
+  background: rgba(
+    255,
+    255,
+    255,
+    0.95
+  );
+
+  backdrop-filter: blur(12px);
+
+  border-radius: 18px;
+
+  padding: 12px;
+
+  border: 1px solid #e2e8f0;
+
+  box-shadow:
+    0 18px 45px rgba(
+      15,
+      23,
+      42,
+      0.12
+    );
+
+  opacity: 0;
+  visibility: hidden;
+
+  transform: translateY(10px);
+
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease,
+    visibility 0.25s ease;
+
+  z-index: 999;
+
+}
+
+/* SHOW MENU */
+
+.dropdown:hover .dropdown-content {
+
+  opacity: 1;
+
+  visibility: visible;
+
+  transform: translateY(0);
+
+}
+
+/* DROPDOWN LINKS */
+
+.dropdown-content a {
+
+  display: block;
+
+  padding: 14px 16px;
+
+  border-radius: 12px;
+
+  text-decoration: none;
+
+  font-size: 14px;
+
+  font-weight: 500;
+
+  color: #0f172a;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+
+}
+
+.dropdown-content a:hover {
+
+  background: linear-gradient(
+    135deg,
+    #6d5dfc,
+    #5b4df5
+  );
+
+  color: white;
+
+  transform: translateX(3px);
+
+}
+
+/* =========================================
+   RIGHT SIDE
+========================================= */
+
+.nav-right {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: flex-end;
+
+  gap: 20px;
+
+}
+
+/* LOGIN */
+
+.login-link {
+
+  text-decoration: none;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  color: #111827;
+
+  transition:
+    opacity 0.25s ease,
+    color 0.25s ease;
+
+}
+
+.login-link:hover {
+
+  color: #6d5dfc;
+
+  opacity: 0.9;
+
+}
+
+/* =========================================
+   SIGN UP BUTTON
+========================================= */
+
+.signup-btn {
+
+  background: linear-gradient(
+    135deg,
+    #6d5dfc,
+    #5b4df5
+  );
+
+  color: white !important;
+
+  padding: 13px 24px;
+
+  border-radius: 999px;
+
+  text-decoration: none;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  box-shadow:
+    0 10px 24px rgba(
+      109,
+      93,
+      252,
+      0.25
+    );
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    opacity 0.25s ease;
+
+}
+
+.signup-btn:hover {
+
+  transform: translateY(-2px);
+
+  opacity: 0.95;
+
+  box-shadow:
+    0 14px 28px rgba(
+      109,
+      93,
+      252,
+      0.32
+    );
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+  .navbar {
+
+    padding: 18px 0;
+
+  }
+
+  .navbar-layout {
+
+    grid-template-columns: 1fr;
+
+    gap: 20px;
+
+  }
+
+  .nav-brand {
+
+    justify-self: center;
+
+  }
+
+  .nav-center {
+
+    flex-wrap: wrap;
+
+    gap: 20px;
+
+  }
+
+  .nav-right {
+
+    justify-content: center;
+
+  }
+
+  .dropdown-content {
+
+    left: 50%;
+
+    transform:
+      translateX(-50%)
+      translateY(10px);
+
+  }
+
+  .dropdown:hover .dropdown-content {
+
+    transform:
+      translateX(-50%)
+      translateY(0);
+
+  }
+
+}

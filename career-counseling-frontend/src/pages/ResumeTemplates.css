@@ -1,0 +1,300 @@
+/* =========================================
+   RESUME TEMPLATES PAGE
+========================================= */
+
+.templates-page {
+
+  min-height: 100vh;
+
+  padding:
+    120px 60px 80px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f8fafc,
+      #eef2ff,
+      #ffffff
+    );
+
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.templates-header {
+
+  text-align: center;
+
+  margin-bottom: 70px;
+
+}
+
+.templates-header h1 {
+
+  font-size: 54px;
+
+  font-weight: 800;
+
+  color: #111827;
+
+  margin-bottom: 18px;
+
+}
+
+.templates-header p {
+
+  font-size: 18px;
+
+  color: #64748b;
+
+  max-width: 700px;
+
+  margin: 0 auto;
+
+  line-height: 1.7;
+
+}
+
+/* =========================================
+   GRID
+========================================= */
+
+.templates-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, 1fr);
+
+  gap: 40px;
+
+  max-width: 1100px;
+
+  margin: 0 auto;
+  @media (max-width: 768px) {
+
+    grid-template-columns: 1fr;
+
+  }
+
+}
+
+/* =========================================
+   CARD
+========================================= */
+
+.template-card {
+
+  background: white;
+
+  border-radius: 24px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 18px 40px rgba(
+      15,
+      23,
+      42,
+      0.08
+    );
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+
+}
+
+.template-card:hover {
+
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 25px 50px rgba(
+      15,
+      23,
+      42,
+      0.14
+    );
+
+}
+
+/* =========================================
+   IMAGE WRAPPER
+========================================= */
+
+.template-image-wrapper {
+
+  position: relative;
+
+  overflow: hidden;
+
+}
+
+/* IMAGE */
+
+.template-image {
+
+  width: 100%;
+
+  height: 520px;
+
+  object-fit: contain;
+
+  background: #f8fafc;
+
+  padding: 12px;
+
+  transition:
+    transform 0.4s ease;
+
+}
+
+.template-card:hover .template-image {
+
+  transform: scale(1.03);
+
+}
+
+/* =========================================
+   OVERLAY
+========================================= */
+
+.template-overlay {
+
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    rgba(0,0,0,0.55);
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  opacity: 0;
+
+  transition:
+    opacity 0.35s ease;
+
+}
+
+.template-card:hover
+.template-overlay {
+
+  opacity: 1;
+
+}
+
+/* =========================================
+   BUTTON
+========================================= */
+
+.use-template-btn {
+
+  background:
+    linear-gradient(
+      135deg,
+      #6d5dfc,
+      #5b4df5
+    );
+
+  color: white;
+
+  border: none;
+
+  padding:
+    16px 28px;
+
+  border-radius: 999px;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.25s ease,
+    opacity 0.25s ease;
+
+}
+
+.use-template-btn:hover {
+
+  transform: scale(1.05);
+
+  opacity: 0.95;
+
+}
+
+/* =========================================
+   INFO
+========================================= */
+
+.template-info {
+
+  padding: 22px;
+
+  text-align: center;
+
+}
+
+.template-info h3 {
+
+  font-size: 24px;
+
+  font-weight: 700;
+
+  color: #111827;
+
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+  .templates-page {
+
+    padding:
+      100px 24px 60px;
+
+  }
+
+  .templates-header h1 {
+
+    font-size: 38px;
+
+  }
+
+}
+
+/* =========================================
+   COMING SOON
+========================================= */
+
+.coming-soon-text {
+
+  text-align: center;
+
+  margin-top: 70px;
+
+}
+
+.coming-soon-text p {
+
+  font-size: 18px;
+
+  font-weight: 500;
+
+  color: #64748b;
+
+  letter-spacing: 0.3px;
+
+}
